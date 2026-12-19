@@ -4,7 +4,7 @@ MVP de Análise de Dados e Boas Práticas: análise exploratória e pré-process
 
 **Autor:** Alexandre Caspechaque
 
-**Google Colab:** [https://colab.research.google.com/drive/1S-0khMHjJX1XtWKy3oBP0VJZLWXCW4BI#scrollTo=mvp-46](https://colab.research.google.com/drive/1S-0khMHjJX1XtWKy3oBP0VJZLWXCW4BI?usp=sharing)
+**Google Colab:** [[https://colab.research.google.com/drive/1S-0khMHjJX1XtWKy3oBP0VJZLWXCW4BI#scrollTo=mvp-46](https://colab.research.google.com/drive/1S-0khMHjJX1XtWKy3oBP0VJZLWXCW4BI?usp=sharing)](https://colab.research.google.com/drive/1S-0khMHjJX1XtWKy3oBP0VJZLWXCW4BI?usp=sharing)
 
 ## Perguntas
 
